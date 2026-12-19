@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 190" width="580" height="190" role="img" aria-label="SuperToken: Prepaid AI API access for Indonesia">
+<title>SuperToken: Prepaid AI API access for Indonesia</title>
+<style>.sw{animation:sw 5s ease-in-out infinite}@keyframes sw{0%{transform:translateX(-200px)}60%,100%{transform:translateX(780px)}}.pl{animation:pl 2.4s ease-in-out infinite}@keyframes pl{50%{opacity:.3}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#16223d"/></linearGradient>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="580" height="190" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="580" height="190" fill="url(#bg)"/>
+<rect class="sw" y="0" width="160" height="190" fill="url(#sh)" transform="skewX(-18)"/>
+<rect width="6" height="190" fill="#ffe566"/>
+</g>
+<rect x=".5" y=".5" width="579" height="189" rx="14" fill="none" stroke="#334155"/>
+<circle class="pl" cx="34" cy="34" r="5" fill="#ffe566"/>
+<text x="50" y="40" font-family='Inter,"Segoe UI",Helvetica,Arial,sans-serif' font-size="25" font-weight="800" fill="#f8fafc">SuperToken</text>
+<text x="28" y="76" font-family='Inter,"Segoe UI",Helvetica,Arial,sans-serif' font-size="17" font-weight="600" fill="#e2e8f0">Prepaid AI API access for Indonesia</text>
+<text x="28" y="104" font-family='Inter,"Segoe UI",Helvetica,Arial,sans-serif' font-size="14" fill="#94a3b8">One key · 31 models · from Rp 5,000</text>
+<rect x="28" y="136" width="106" height="26" rx="13" fill="#ffe566" fill-opacity=".14" stroke="#ffe566" stroke-opacity=".5"/><text x="81" y="154" text-anchor="middle" font-family='Inter,"Segoe UI",Helvetica,Arial,sans-serif' font-size="13" font-weight="600" fill="#ffe566">OpenAI SDK</text><rect x="142.0" y="136" width="131" height="26" rx="13" fill="#ffe566" fill-opacity=".14" stroke="#ffe566" stroke-opacity=".5"/><text x="208" y="154" text-anchor="middle" font-family='Inter,"Segoe UI",Helvetica,Arial,sans-serif' font-size="13" font-weight="600" fill="#ffe566">Anthropic SDK</text><rect x="281.2" y="136" width="148" height="26" rx="13" fill="#ffe566" fill-opacity=".14" stroke="#ffe566" stroke-opacity=".5"/><text x="355" y="154" text-anchor="middle" font-family='Inter,"Segoe UI",Helvetica,Arial,sans-serif' font-size="13" font-weight="600" fill="#ffe566">No subscription</text>
+<text x="28" y="180" font-family='SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace' font-size="12" fill="#64748b">std.ai.id</text>
+</svg>

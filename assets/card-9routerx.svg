@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 190" width="580" height="190" role="img" aria-label="9RouterX: Self-hosted LLM gateway in one Go binary">
+<title>9RouterX: Self-hosted LLM gateway in one Go binary</title>
+<style>.sw{animation:sw 5s ease-in-out infinite}@keyframes sw{0%{transform:translateX(-200px)}60%,100%{transform:translateX(780px)}}.pl{animation:pl 2.4s ease-in-out infinite}@keyframes pl{50%{opacity:.3}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#16223d"/></linearGradient>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="580" height="190" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="580" height="190" fill="url(#bg)"/>
+<rect class="sw" y="0" width="160" height="190" fill="url(#sh)" transform="skewX(-18)"/>
+<rect width="6" height="190" fill="#3b82f6"/>
+</g>
+<rect x=".5" y=".5" width="579" height="189" rx="14" fill="none" stroke="#334155"/>
+<circle class="pl" cx="34" cy="34" r="5" fill="#3b82f6"/>
+<text x="50" y="40" font-family='Inter,"Segoe UI",Helvetica,Arial,sans-serif' font-size="25" font-weight="800" fill="#f8fafc">9RouterX</text>
+<text x="28" y="76" font-family='Inter,"Segoe UI",Helvetica,Arial,sans-serif' font-size="17" font-weight="600" fill="#e2e8f0">Self-hosted LLM gateway in one Go binary</text>
+<text x="28" y="104" font-family='Inter,"Segoe UI",Helvetica,Arial,sans-serif' font-size="14" fill="#94a3b8">400+ providers · 245 free models · auto failover</text>
+<rect x="28" y="136" width="39" height="26" rx="13" fill="#3b82f6" fill-opacity=".14" stroke="#3b82f6" stroke-opacity=".5"/><text x="47" y="154" text-anchor="middle" font-family='Inter,"Segoe UI",Helvetica,Arial,sans-serif' font-size="13" font-weight="600" fill="#3b82f6">Go</text><rect x="74.8" y="136" width="114" height="26" rx="13" fill="#3b82f6" fill-opacity=".14" stroke="#3b82f6" stroke-opacity=".5"/><text x="132" y="154" text-anchor="middle" font-family='Inter,"Segoe UI",Helvetica,Arial,sans-serif' font-size="13" font-weight="600" fill="#3b82f6">LLM gateway</text><rect x="197.2" y="136" width="114" height="26" rx="13" fill="#3b82f6" fill-opacity=".14" stroke="#3b82f6" stroke-opacity=".5"/><text x="254" y="154" text-anchor="middle" font-family='Inter,"Segoe UI",Helvetica,Arial,sans-serif' font-size="13" font-weight="600" fill="#3b82f6">Token saver</text>
+<text x="28" y="180" font-family='SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace' font-size="12" fill="#64748b">9routerx.yanstd.dev</text>
+</svg>
