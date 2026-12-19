@@ -7,7 +7,7 @@
 [![Website](https://img.shields.io/badge/yanstd.dev-Portfolio-0f1a36?style=for-the-badge&logo=googlechrome&logoColor=white)](https://yanstd.dev/)
 [![X](https://img.shields.io/badge/X-@yanstd88-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yanstd88)
 [![Threads](https://img.shields.io/badge/Threads-@yanstd888-101010?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.com/@yanstd888)
-[![Telegram](https://img.shields.io/badge/Telegram-@aiclub__id-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/aiclub_id)
+[![Telegram](https://img.shields.io/badge/Telegram-AICLUB%20Channel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/aiclub_id)
 
 [![Followers](https://img.shields.io/github/followers/yanstd888?style=flat-square&logo=github&label=GitHub%20followers&color=2563EB)](https://github.com/yanstd888?tab=followers)
 [![Total stars](https://img.shields.io/github/stars/yanstd888?style=flat-square&logo=github&label=Total%20stars&color=FFD23F&labelColor=111111)](https://github.com/yanstd888?tab=repositories)
